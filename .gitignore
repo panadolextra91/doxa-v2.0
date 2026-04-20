@@ -1,0 +1,9 @@
+.agent
+.claude
+.codex
+.cursor
+node_modules
+.env
+.DS_Store
+.vscode
+.idea
